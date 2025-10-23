@@ -1,0 +1,7 @@
+2025/10/09-11:31:13.409 2b98 Reusing MANIFEST C:\Users\SPXBR26303\Documents\SHOPEE\Códigos\Automação SPX (Selenium)\SPX_Selenium_Profile\Default\IndexedDB\https_fms.business.accounts.shopee.com.br_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/09-11:31:13.409 2b98 Recovering log #4
+2025/10/09-11:31:13.410 2b98 Reusing old log C:\Users\SPXBR26303\Documents\SHOPEE\Códigos\Automação SPX (Selenium)\SPX_Selenium_Profile\Default\IndexedDB\https_fms.business.accounts.shopee.com.br_0.indexeddb.leveldb/000004.log 
+2025/10/09-11:31:13.426 17e0 Level-0 table #8: started
+2025/10/09-11:31:13.430 17e0 Level-0 table #8: 5361 bytes OK
+2025/10/09-11:31:13.434 17e0 Delete type=0 #4
+2025/10/09-11:31:13.435 2b98 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

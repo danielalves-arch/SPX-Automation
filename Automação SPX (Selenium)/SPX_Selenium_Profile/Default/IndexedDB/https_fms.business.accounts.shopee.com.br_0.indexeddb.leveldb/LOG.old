@@ -1,0 +1,6 @@
+2025/10/09-11:29:16.830 6724 Creating DB C:\Users\SPXBR26303\Documents\SHOPEE\Códigos\Automação SPX (Selenium)\SPX_Selenium_Profile\Default\IndexedDB\https_fms.business.accounts.shopee.com.br_0.indexeddb.leveldb since it was missing.
+2025/10/09-11:29:16.842 6724 Reusing MANIFEST C:\Users\SPXBR26303\Documents\SHOPEE\Códigos\Automação SPX (Selenium)\SPX_Selenium_Profile\Default\IndexedDB\https_fms.business.accounts.shopee.com.br_0.indexeddb.leveldb/MANIFEST-000001
+2025/10/09-11:29:17.961 69f4 Level-0 table #5: started
+2025/10/09-11:29:17.970 69f4 Level-0 table #5: 807 bytes OK
+2025/10/09-11:29:17.975 69f4 Delete type=0 #3
+2025/10/09-11:29:17.976 5674 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
